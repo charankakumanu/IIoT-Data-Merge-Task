@@ -1,0 +1,18 @@
+{
+  "deviceID": "DKB-12345-MACHINE-001",
+  "deviceType": "HeavyMachineryPress",
+  "timestamp": 1637592000000,
+  "location": {
+    "country": "Japan",
+    "city": "Tokyo",
+    "area": "Factory Floor 1",
+    "process": "Stamping"
+  },
+  "data": {
+    "temperature": 85.2,
+    "pressure": 120.5,
+    "humidity": 45.3,
+    "vibration": 2.1,
+    "powerConsumption": 150.7
+  }
+}
